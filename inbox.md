@@ -1,3 +1,8 @@
+## 2026-12-05
+- 2026-12-05 [ ] adguard-pi: change AGH admin password (UI http://192.168.18.186:3000) + Linux password (`ssh -i ~/.ssh/id_ak sasha@192.168.18.186` → `passwd`) — bootstrap pw exposed in session chat. (22:52)
+- 2026-12-05 [ ] adguard-pi: confirm DHCP Static IP reservation in Huawei EG8021V5 (b8:27:eb:44:b2:74 → 192.168.18.186) — else a Pi reboot may drift its IP and break LAN DNS. (22:52)
+- 2026-12-05 [ ] adguard-pi optional: add Hagezi Pro blocklist (filtering UI, https://hagezi.net/dns/pro.txt); `Host adguard` block in chezmoi ~/.ssh/config with IdentityFile id_ak. (22:52)
+
 - 2026-04-11 [ ] Commit or discard the remaining `.gitignore` change in `nayra` after deciding whether local artifacts should be shared repo-wide
 
 ## 2026-11-21
