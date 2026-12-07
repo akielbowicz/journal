@@ -151,3 +151,8 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] lefthook pre-push lingers after all commands print ✓ (hook-sync against .beads/hooks?); concurrent sessions' pushes then hang each other — catherine session 2026-11-25, 5 stalls until window cleared
 
 - [ ] Authorize push: at/vandelay (5 commits incl. a7d/941f4b1) + at/frontend (journey/beads commits) — both local-only; operator decision. (17:00)
+
+## 2026-12-07 (pi4b setup)
+- [ ] Router: DHCP reservations for pi3bp (192.168.18.185 — pi4b's fstab NFS mount depends on this IP) and pi4b (192.168.18.40). (12:19)
+- [ ] Physical: ethernet cable to pi4b → ~5× NFS throughput (5.8 MB/s over WiFi today). (12:19)
+- [ ] pi4b: optional `unattended-upgrades` for auto security patches; periodic `nix-collect-garbage -d` (store 2.1G, 19G free). (12:19)
