@@ -1,3 +1,9 @@
+## 2026-12-07
+- 2026-12-07 [ ] jetson: DHCP Static reservation 192.168.18.42 in Huawei EG8021V5 — fleet convention (pi3bp .185 / pi4b .40 already pending too). (20:32)
+- 2026-12-07 [ ] hardware: buy USB3 UHS-I SD card reader (~$10) — SY-T18 (serial 121220160204) condemned after silently corrupting a JetPack flash write (whisper rule 2026-12-07); also decide discard vs keep of the dead 64GB card (unrecovered read @ sector 0). (20:32)
+- 2026-12-07 [ ] jetson: sshd hardening — mirror pi4b's drop-in (`/etc/ssh/sshd_config.d/50-disable-password.conf`: PasswordAuthentication no, KbdInteractiveAuthentication no, PermitRootLogin no) now that key auth works (`ssh jetson`). (20:32)
+- 2026-12-07 [ ] jetson: install tailscale to join the fleet mesh; Immich deferred until storage decision (USB SSD vs NFS from pi3bp — never SD card). (20:32)
+
 ## 2026-12-05
 - 2026-12-05 [ ] adguard-pi: change AGH admin password (UI http://192.168.18.186:3000) + Linux password (`ssh -i ~/.ssh/id_ak sasha@192.168.18.186` → `passwd`) — bootstrap pw exposed in session chat. (22:52)
 - 2026-12-05 [ ] adguard-pi: confirm DHCP Static IP reservation in Huawei EG8021V5 (b8:27:eb:44:b2:74 → 192.168.18.186) — else a Pi reboot may drift its IP and break LAN DNS. (22:52)
