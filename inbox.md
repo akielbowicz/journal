@@ -162,3 +162,10 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] Router: DHCP reservations for pi3bp (192.168.18.185 — pi4b's fstab NFS mount depends on this IP) and pi4b (192.168.18.40). (12:19)
 - [ ] Physical: ethernet cable to pi4b → ~5× NFS throughput (5.8 MB/s over WiFi today). (12:19)
 - [ ] pi4b: optional `unattended-upgrades` for auto security patches; periodic `nix-collect-garbage -d` (store 2.1G, 19G free). (12:19)
+
+## 2026-12-08 (immich)
+- [ ] **Copy borg passphrase to password manager** — `ssh pi3bp 'cat ~/.borg-passphrase'`; the pi copy is the only one, and the Hetzner backup is unreadable without it. (14:34)
+- [ ] Router: DHCP reservation for **jetson (192.168.18.42)** — the Immich phone-app URL and the pi3bp NFS export both depend on this IP (extends the 2026-12-07 pi4b-session reservation item). (14:34)
+- [ ] Optional: jetson desktop off — `sudo systemctl set-default multi-user` + reboot gives Immich ~500MB more RAM on the 4GB Nano. (14:34)
+- [ ] Optional: Tailscale on jetson for away-from-home phone access; sshd hardening (mirror pi4b's 50-disable-password.conf). (14:34)
+- [ ] Optional: historic Google Photos library via takeout.google.com → Immich import. (14:34)
