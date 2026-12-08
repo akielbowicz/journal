@@ -32,8 +32,17 @@
 - La tarjeta Android de 32 GB se jubiló igual (rot at-rest desde 2018: thumbnails de podcasts corruptos en la tarjeta misma). Tarjeta Bullseye reutilizada — verificada sin nada personal antes de borrar (`/home/pi` stock + PDF oficial).
 - Los errores de lectura/USB-resets de dmesg eran el lector+hub, no las tarjetas.
 
+## Diagnóstico 2026-12-07: "AdGuard rompe YouTube" — falso positivo
+
+- Síntoma: navegador de este laptop (192.168.18.20) pide `rr1/rr3---sn-ab5l6nsr.googlevideo.com` → NXDOMAIN → spinner infinito.
+- **AdGuard inocente**: respuestas byte-idénticas a 1.1.1.1/8.8.8.8 en todos los dominios YouTube; 0 entradas filtradas en querylog; `sn-ab5l6nsr` es NXDOMAIN **en Cloudflare, Google y Quad9 a la vez** — clúster CDN retirado. El manifiesto de reproducción (cacheado o servido por la API) apuntaba a un edge muerto.
+- Fix: limpiar caché del navegador / ventana incógnito / reiniciar app → manifiesto fresco con clúster vivo (`sn-2capjvn-x1xl` resolvía bien ese mismo día).
+- Reset de contraseña AGH hecho (bcrypt vía `htpasswd -bnBC 10` → stop → yaml línea 16 → start). La vieja bootstrap se recuperó offline del chat verificándola contra el hash SHA-512 de `flash-pi.sh` (salt conocido, sin brute-force).
+- Gotcha API v1.0.1: querylog sin underscore; entradas llevan `status` (NOERROR/NXDOMAIN) y `cached`, el bloqueo real se ve en `reason`/`rules`.
+
 ## Pendientes
 
-- [ ] Cambiar contraseña admin de AGH (UI) y Linux (`passwd`) — la bootstrap apareció en el chat.
+- [x] Cambiar contraseña admin de AGH — hecho 2026-12-07 (queda rotar Linux `passwd`; el plaintext nuevo vive en `/tmp/pi-new-pw` del laptop).
 - [ ] Confirmar reserva DHCP estática en el router (MAC → 192.168.18.186).
-- [ ] Opcional: lista Hagezi Pro; bloque `Host adguard` en `~/.ssh/config` (chezmoi-managed).
+- [ ] Opcional: lista Hagezi Pro.
+- [x] Bloque `Host adguard` en `~/.ssh/config` (2026-12-07: añadido y ya gestionado por chezmoi → `dot_ssh/private_config`; `ssh adguard` sin user/clave/IP).
