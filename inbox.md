@@ -1,5 +1,5 @@
 ## 2026-12-08
-- 2026-12-08 [ ] magcubic: repoint Jellyfin server to pi4b `https://192.168.18.40:8920` (or `http://…:8096`) — server is 12.4.0 (projector demanded ≥10.11.0 + SSL auto-detect); repoint phone/other Jellyfin clients too. (20:58)
+- 2026-12-08 [x] magcubic: repoint Jellyfin server to pi4b — DONE 21:2x, user confirmed working; verified in pi4b Devices table: 'Jellyfin Android TV'/ADT-3 last-activity timestamps fresh at cutover. Server: `https://192.168.18.40:8920`. (20:58)
 - 2026-12-08 [ ] jellyfin-pi4b: Dashboard → Scan All Libraries once after clients connect — 12.x post-upgrade requirement (alternate versions regroup on scan). (20:58)
 - 2026-12-08 [x] pi3bp: alfa-gateway — KILLED on user order 21:1x (container + node:22 image + stray alpine:latest removed; docker now empty; `/srv/alfa` workspace 245M KEPT — source/config/dist + gateway.toml live there; six provider API keys lived only in container env, destroyed, not copied anywhere). (20:58)
 - 2026-12-08 [x] pi3bp: decommission old jellyfin docker stack — DONE 21:0x (container rm'd, both images rm'd ~736MB, `~/jellyfin/` compose dir + `/srv/jellyfin/` 403M config/cache/backups deleted; NFS exports + alfa-gateway untouched; pi4b NFS read verified). (20:58)
