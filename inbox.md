@@ -2,7 +2,7 @@
 - 2026-12-08 [ ] magcubic: repoint Jellyfin server to pi4b `https://192.168.18.40:8920` (or `http://…:8096`) — server is 12.4.0 (projector demanded ≥10.11.0 + SSL auto-detect); repoint phone/other Jellyfin clients too. (20:58)
 - 2026-12-08 [ ] jellyfin-pi4b: Dashboard → Scan All Libraries once after clients connect — 12.x post-upgrade requirement (alternate versions regroup on scan). (20:58)
 - 2026-12-08 [ ] pi3bp: investigate `alfa-gateway` container — exited (0) ~38h ago unattended; confirm intent or `docker start alfa-gateway`. (20:58)
-- 2026-12-08 [ ] pi3bp: decommission old jellyfin docker stack (stopped container + `/home/pi/jellyfin/docker-compose.yml` + `/srv/jellyfin/config*` backups) once Magcubic + clients confirmed on pi4b. (20:58)
+- 2026-12-08 [x] pi3bp: decommission old jellyfin docker stack — DONE 21:0x (container rm'd, both images rm'd ~736MB, `~/jellyfin/` compose dir + `/srv/jellyfin/` 403M config/cache/backups deleted; NFS exports + alfa-gateway untouched; pi4b NFS read verified). (20:58)
 
 ## 2026-12-07
 - 2026-12-07 [ ] jetson: DHCP Static reservation 192.168.18.42 in Huawei EG8021V5 — fleet convention (pi3bp .185 / pi4b .40 already pending too). (20:32)
