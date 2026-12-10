@@ -1,6 +1,6 @@
 ## 2026-12-08
 - 2026-12-08 [x] magcubic: repoint Jellyfin server to pi4b — DONE 21:2x, user confirmed working; verified in pi4b Devices table: 'Jellyfin Android TV'/ADT-3 last-activity timestamps fresh at cutover. Server: `https://192.168.18.40:8920`. (20:58)
-- 2026-12-08 [ ] jellyfin-pi4b: Dashboard → Scan All Libraries once after clients connect — 12.x post-upgrade requirement (alternate versions regroup on scan). (20:58)
+- 2026-12-08 [x] jellyfin-pi4b: Dashboard → Scan All Libraries once after clients connect — 12.x post-upgrade requirement (alternate versions regroup on scan). DONE 2026-12-09 (scheduled run 12:01, plus a manual refresh) — and it is what broke the library: the scan dropped the migrated `CollectionFolder` rows pointing at the Docker-era `/config/root/default`; library root repointed to `/var/lib/jellyfin/root/default` and shells re-materialized 2026-12-09 21:5x, user confirmed. See log 2026-12-09 Session:21:32. (20:58)
 - 2026-12-08 [x] pi3bp: alfa-gateway — KILLED on user order 21:1x (container + node:22 image + stray alpine:latest removed; docker now empty; `/srv/alfa` workspace 245M KEPT — source/config/dist + gateway.toml live there; six provider API keys lived only in container env, destroyed, not copied anywhere). (20:58)
 - 2026-12-08 [x] pi3bp: decommission old jellyfin docker stack — DONE 21:0x (container rm'd, both images rm'd ~736MB, `~/jellyfin/` compose dir + `/srv/jellyfin/` 403M config/cache/backups deleted; NFS exports + alfa-gateway untouched; pi4b NFS read verified). (20:58)
 
