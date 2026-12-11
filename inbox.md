@@ -1,4 +1,5 @@
 ## 2026-12-11
+- 2026-12-11 [ ] oci-email: consider DMARC p=quarantine (SPF+DKIM pass; upgrade when ready to enforce) + set From display names in senders. (19:31)
 - 2026-12-11 [ ] rotate typesafe + openrouter API keys — values printed into session log during `chezmoi.toml` dump (2026-12-11 OCI email session). (18:05)
 - 2026-12-11 [ ] oci-email: wire Postfix relay (relayhost smtp.email.us-ashburn-1.oci.oraclecloud.com:465, sasl_passwd from chezmoi [data.oci_email]) on whichever box needs system mail — optional, on demand. (18:05)
 
