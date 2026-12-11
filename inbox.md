@@ -1,3 +1,7 @@
+## 2026-12-11
+- 2026-12-11 [ ] rotate typesafe + openrouter API keys — values printed into session log during `chezmoi.toml` dump (2026-12-11 OCI email session). (18:05)
+- 2026-12-11 [ ] oci-email: wire Postfix relay (relayhost smtp.email.us-ashburn-1.oci.oraclecloud.com:465, sasl_passwd from chezmoi [data.oci_email]) on whichever box needs system mail — optional, on demand. (18:05)
+
 ## 2026-12-08
 - 2026-12-08 [x] magcubic: repoint Jellyfin server to pi4b — DONE 21:2x, user confirmed working; verified in pi4b Devices table: 'Jellyfin Android TV'/ADT-3 last-activity timestamps fresh at cutover. Server: `https://192.168.18.40:8920`. (20:58)
 - 2026-12-08 [x] jellyfin-pi4b: Dashboard → Scan All Libraries once after clients connect — 12.x post-upgrade requirement (alternate versions regroup on scan). DONE 2026-12-09 (scheduled run 12:01, plus a manual refresh) — and it is what broke the library: the scan dropped the migrated `CollectionFolder` rows pointing at the Docker-era `/config/root/default`; library root repointed to `/var/lib/jellyfin/root/default` and shells re-materialized 2026-12-09 21:5x, user confirmed. See log 2026-12-09 Session:21:32. (20:58)
