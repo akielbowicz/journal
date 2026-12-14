@@ -181,3 +181,4 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] Optional: Tailscale on jetson for away-from-home phone access; sshd hardening (mirror pi4b's 50-disable-password.conf). (14:34)
 - [ ] Optional: historic Google Photos library via takeout.google.com → Immich import. (14:34)
 - [ ] **Chromatic desktop apps vs michael** — terminal palette can't reach truecolor/256 emitted by apps (ls, nushell, tabs). Decide: GNOME Accessibility grayscale filter (truecolor-proof, matches phone) vs per-app dechroma. (10:19)
+- [ ] Optional: upstream nushell issue — themable error/diagnostic colors (miette hardcodes red/magenta in 0.117). (10:40)
