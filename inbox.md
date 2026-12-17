@@ -182,3 +182,7 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] Optional: historic Google Photos library via takeout.google.com → Immich import. (14:34)
 - [ ] **Chromatic desktop apps vs michael** — terminal palette can't reach truecolor/256 emitted by apps (ls, nushell, tabs). Decide: GNOME Accessibility grayscale filter (truecolor-proof, matches phone) vs per-app dechroma. (10:19)
 - [ ] Optional: upstream nushell issue — themable error/diagnostic colors (miette hardcodes red/magenta in 0.117). (10:40)
+
+## 2026-12-16 (tambor 0.2.1)
+- [ ] dangerous-writing jam: drop its textarea-frame vendor patch (tambor-8xq7/av7k fixed via `overlayMetrics` in tambor 0.2.1). (21:21)
+- [ ] Stale wai pipeline run `tdd-ro5-2026-11-24-release-020-greenup` (advanced orient→step2 by tdd-ro5 gate note on 2026-12-16) — reset or close it. (21:21)
