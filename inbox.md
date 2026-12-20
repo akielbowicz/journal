@@ -185,7 +185,7 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 
 ## 2026-12-16 (tambor 0.2.1)
 - [ ] dangerous-writing jam: drop its textarea-frame vendor patch (tambor-8xq7/av7k fixed via `overlayMetrics` in tambor 0.2.1). (21:21)
-- [ ] Stale wai pipeline run `tdd-ro5-2026-11-24-release-020-greenup` (advanced orient→step2 by tdd-ro5 gate note on 2026-12-16) — reset or close it. (21:21)
+- [x] Stale wai pipeline runs cleaned: 11-24 run already gone from .wai/pipeline-runs/; 12-04 pairing run completed via its own protocol (wai add research SHIP + approve + next) on 2026-12-19. (00:20)
 
 ## 2026-12-19 (alfa web fetch)
 - [ ] GH Actions billing: dist.yml rojo en cada push (spending limit / payment) — al resolverlo, `just deploy-micro` vuelve a bastar solo; mientras, deploy = artifact local + publish dist-main + deploy-micro (runbook alfa-micro-deploy.md §billing-deferral). (00:05)
