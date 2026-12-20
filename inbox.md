@@ -189,3 +189,8 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 
 ## 2026-12-19 (alfa web fetch)
 - [ ] GH Actions billing: dist.yml rojo en cada push (spending limit / payment) — al resolverlo, `just deploy-micro` vuelve a bastar solo; mientras, deploy = artifact local + publish dist-main + deploy-micro (runbook alfa-micro-deploy.md §billing-deferral). (00:05)
+
+## 2026-12-20 (Taller-de-Sasha — suscripción + correo)
+- [ ] Testear desde el sitio real el formulario del boletín del blog (`/blog/` → "Cada post, por correo") — único flujo sin ejercitar de punta a punta por Sasha. (17:41)
+- [ ] Trámite: archivar el change `identidad-visual-taller` cuando se cierre visualmente (mismo rito que `anotarse-con-registro`, archivado hoy). (17:41)
+- [ ] Opcional: DMARC `_dmarc.saxa.xyz` con `rua=mailto:taller@saxa.xyz` para reportes de entrega (SPF+DKIM ya pasan, p=none activo). (17:41)
