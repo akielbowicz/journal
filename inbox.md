@@ -194,3 +194,7 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] Testear desde el sitio real el formulario del boletín del blog (`/blog/` → "Cada post, por correo") — único flujo sin ejercitar de punta a punta por Sasha. (17:41)
 - [ ] Trámite: archivar el change `identidad-visual-taller` cuando se cierre visualmente (mismo rito que `anotarse-con-registro`, archivado hoy). (17:41)
 - [ ] Opcional: DMARC `_dmarc.saxa.xyz` con `rua=mailto:taller@saxa.xyz` para reportes de entrega (SPF+DKIM ya pasan, p=none activo). (17:41)
+
+## 2026-12-21 (OOM forense + tmuxd)
+- [ ] Verificar en el próximo login que `tmuxd.service` toma el server (cgroup propio): `systemctl --user status tmuxd` debe mostrar el proceso tmux bajo la unidad. (20:00)
+- [ ] Opcional: capar heap por worker con `NODE_OPTIONS=--max-old-space-size=3072` en at/frontend (maxWorkers ya limitado a 4; esto sería segunda capa). (20:00)
