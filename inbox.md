@@ -198,3 +198,6 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 ## 2026-12-21 (OOM forense + tmuxd)
 - [ ] Verificar en el próximo login que `tmuxd.service` toma el server (cgroup propio): `systemctl --user status tmuxd` debe mostrar el proceso tmux bajo la unidad. (20:00)
 - [ ] Opcional: capar heap por worker con `NODE_OPTIONS=--max-old-space-size=3072` en at/frontend (maxWorkers ya limitado a 4; esto sería segunda capa). (20:00)
+
+## 2026-12-22 (tmux michael)
+- [ ] Split colors-only para los overlays michael de nushell (`dot_config/nushell/michael-*.nu`): mismo patrón structure/palette que tmux — los .nu aún llevan behavior mezclado con colores. (10:12)
