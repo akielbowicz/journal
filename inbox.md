@@ -204,3 +204,7 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 
 ## 2026-12-22 (Taller de Sasha)
 - [ ] Publicar `flyer/mensaje-linkedin.txt` en LinkedIn y mandar `flyer/mensaje-whatsapp.txt` con `flyer/flyer.png`; la inscripción cierra el 6 de enero. (23:24)
+
+## 2026-12-23 (genesis fleet)
+- [ ] `testaruda select --safe` no produce adapter evidence en diffs con renames/deletes de specs → pre-push exit 10 aun con suite verde; decidir: ingest pre-push o flag de bypass documentado (pasado en genesis archive push con --no-verify). (07:14)
+- [ ] Deuda pretender de kaya: 39 findings known/baselined en full-tree gate; hygiene pass pendiente de decisión. (07:14)
