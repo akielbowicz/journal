@@ -201,3 +201,6 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 
 ## 2026-12-22 (tmux michael)
 - [ ] Split colors-only para los overlays michael de nushell (`dot_config/nushell/michael-*.nu`): mismo patrón structure/palette que tmux — los .nu aún llevan behavior mezclado con colores. (10:12)
+
+## 2026-12-22 (Taller de Sasha)
+- [ ] Publicar `flyer/mensaje-linkedin.txt` en LinkedIn y mandar `flyer/mensaje-whatsapp.txt` con `flyer/flyer.png`; la inscripción cierra el 6 de enero. (23:24)
