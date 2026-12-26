@@ -208,3 +208,10 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 ## 2026-12-23 (genesis fleet)
 - [ ] `testaruda select --safe` no produce adapter evidence en diffs con renames/deletes de specs → pre-push exit 10 aun con suite verde; decidir: ingest pre-push o flag de bypass documentado (pasado en genesis archive push con --no-verify). (07:14)
 - [ ] Deuda pretender de kaya: 39 findings known/baselined en full-tree gate; hygiene pass pendiente de decisión. (07:14)
+
+## 2026-12-25 (fleet pi3b/pi4b)
+- [ ] Instalar Tailscale en pi3b y borrar el nodo viejo `pi3bp` (offline) de la tailnet para liberar el nombre. (21:55)
+- [ ] Cambiar el password temporal de `sasha@pi3bp` (`pi3b-bluefin-tmp1`). (21:55)
+- [ ] Limpiar fstab de bluefin: líneas NFS viejas `192.168.18.185:/mnt/library/{Movies,Shows}` (ya no hay export activo; automount falla silencioso). (21:55)
+- [ ] Test de playback en Jellyfin UI (episodio Madame Blanc S03E04 que daba fatal error). (21:55)
+- [ ] Remover el relay socat legacy en pi4b:2222 si el path LAN directo queda como único acceso a pi3bp. (23:00)
