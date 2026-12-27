@@ -221,6 +221,10 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] Probar en el grupo lo desplegado en `d40443c` (memoria, research, cancelar, gasto del mes, resumen) y pedir reinicio para verificar que gasto y pendientes sobreviven (bd `alfa-4osk`, `alfa-uvbg`). (22:18)
 - [ ] `bd dolt push` en alfa: los cambios de tickets de hoy están solo en local. (22:18)
 
+## 2026-12-27 (heaven v0.3.0)
+- [ ] Instalar ddl 0.15.2 en esta máquina (es la versión locked del repo) para que `just ci` y el gate ddl-standard queden verdes localmente. (20:57)
+- [ ] Decidir si se filean los ítems restantes de la matriz de la eval de heaven (4–8, 10–12, 14–22) o se dejan en el transcript de catitas. (20:57)
+
 ## 2026-12-26 (fleet standard gate)
 - [ ] Enrolar los ~41 repos NO reubicados en ddl gates standard (misma receta, soporta ambos layouts) — pendiente aprobación HITL. (23:50)
 - [ ] Ticket ddl-side: `ddl install` reporta "installed" sin actualizar store/shim cuando el lock sube de versión (bloqueó agentes y CI de runner fresco). (23:50)
