@@ -231,3 +231,4 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] Ticket ddl-side: el env global siembra su lock desde pins embebidos de ddl (desfasan entre releases; runners/fixtures nuevos fallan con "locked version is missing"). (23:50)
 - [ ] Ledger `charly-enj`: 18 candidatos a ticket esperando aprobación; hub sin remote (commits solo locales). (23:50)
 - [ ] apocalipsis: archive the four applied openspec changes (human verb); wrangler deploy needs CF auth go. (22:38)
+- [ ] pi3bp NFS: si reaparece EIO en remuxes grandes (soft mount over Wi-Fi), migrar a rsync-over-ssh o mover el tráfico de media fuera del Wi-Fi. (15:48)
