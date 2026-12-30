@@ -232,3 +232,5 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] Ledger `charly-enj`: 18 candidatos a ticket esperando aprobación; hub sin remote (commits solo locales). (23:50)
 - [ ] apocalipsis: archive the four applied openspec changes (human verb); wrangler deploy needs CF auth go. (22:38)
 - [ ] pi3bp NFS: si reaparece EIO en remuxes grandes (soft mount over Wi-Fi), migrar a rsync-over-ssh o mover el tráfico de media fuera del Wi-Fi. (15:48)
+- [ ] catherine: split add-diagram-surface draft's 4 over-long requirements (openspec validate red en main CI; el release gate salta validate a propósito). (18:04)
+- [ ] catherine: decidir lefthook hooksPath — `lefthook install --force` en .beads/hooks o quitar una de las dos configs (pushes silenciosos no-op tras gates verdes; ver turu repo `toolchain-gates`). (18:04)
