@@ -234,3 +234,6 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 - [ ] pi3bp NFS: si reaparece EIO en remuxes grandes (soft mount over Wi-Fi), migrar a rsync-over-ssh o mover el tráfico de media fuera del Wi-Fi. (15:48)
 - [ ] catherine: split add-diagram-surface draft's 4 over-long requirements (openspec validate red en main CI; el release gate salta validate a propósito). (18:04)
 - [ ] catherine: decidir lefthook hooksPath — `lefthook install --force` en .beads/hooks o quitar una de las dos configs (pushes silenciosos no-op tras gates verdes; ver turu repo `toolchain-gates`). (18:04)
+
+## 2026-12-31
+- 2026-12-31 [ ] pescadolibro: `just simular bajar` when done with the simulation (containers on :3200/:3225/:54330 still up); close the stray Zen window with a draft to mesa@sim.local, safe to discard. (12:18)
