@@ -237,3 +237,7 @@ Process regularly — migrate items to projects, areas, or resources, or schedul
 
 ## 2026-12-31
 - 2026-12-31 [ ] pescadolibro: `just simular bajar` when done with the simulation (containers on :3200/:3225/:54330 still up); close the stray Zen window with a draft to mesa@sim.local, safe to discard. (12:18)
+- 2026-12-31 [ ] Replace the provider and service keys listed in today's dotfiles session; save the new ones from a normal terminal, never in an agent chat. (17:20)
+- 2026-12-31 [ ] dotfiles: after a few days with `agent omp` / `agent pi`, decide on making them the default, then remove key exports from the shell configs (turu branch topic `resume-agent-secrets`). (17:20)
+- 2026-12-31 [ ] GitHub: review and close the 7 secret alerts (arenero 4, sandbox_de_jupyter, kaya, khipu); they look like saved pages and test files. (17:20)
+- 2026-12-31 [ ] dotfiles: go through the remaining cleanup and hardening items from today's session. (17:20)
